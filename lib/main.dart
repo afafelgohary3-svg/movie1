@@ -1,6 +1,6 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
-import 'package:movie/login/login_screen.dart';
+import 'package:movie/reusable%20widgits/lang_switcher.dart';
 import 'package:movie/utils/reusable_widget/switch_language.dart';
 
 void main()async {
@@ -24,10 +24,7 @@ class MyApp extends StatelessWidget{
        supportedLocales: context.supportedLocales,
        locale: context.locale,
        debugShowCheckedModeBanner: false,
-       initialRoute:LoginScreen.RouteName ,
-       routes: {
-       LoginScreen.RouteName:(context)=>LoginScreen(),
-       },
+       home: SafeArea(child: Center(child: LangSwitcher(),)),
      );
 
 
